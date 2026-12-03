@@ -244,8 +244,6 @@ void GraphRenderer::draw_polygon_absolute(const std::vector<double>& x,
     cairo_restore(cr);  // Restore the graphics paint settings to what we saved them to previously.
 }
 
-void draw_polyline(const std::vector<double>& y, PlotStyle& style);
-
 void GraphRenderer::draw_polygon(const std::vector<double>& x, const std::vector<double>& y,
                                  ShapeStyle& style) {
     if (x.size() != y.size()) {

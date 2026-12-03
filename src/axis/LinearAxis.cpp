@@ -90,7 +90,7 @@ void LinearAxis::draw(RenderContext& ctx, int32_t offset_x, int32_t offset_y) {
         case TOP:
 
             base_const = ctx.current_viewport.margin_top;
-            tick_to_const = use_val_if_enabled(base_const - style.tick_length, style.draw_tick);
+            tick_to_const = base_const - use_val_if_enabled(style.tick_length, style.draw_tick);
             plot_to_const = use_val_if_enabled(base_const + ctx.current_viewport.graph_height,
                                                style.draw_plot_lines);
             text_const =
@@ -104,7 +104,7 @@ void LinearAxis::draw(RenderContext& ctx, int32_t offset_x, int32_t offset_y) {
         case BOTTOM:
 
             base_const = ctx.current_viewport.margin_top + ctx.current_viewport.graph_height;
-            tick_to_const = use_val_if_enabled(base_const + style.tick_length, style.draw_tick);
+            tick_to_const = base_const + use_val_if_enabled(style.tick_length, style.draw_tick);
             plot_to_const =
                 use_val_if_enabled(ctx.current_viewport.margin_top, style.draw_plot_lines);
             text_const =
@@ -118,7 +118,7 @@ void LinearAxis::draw(RenderContext& ctx, int32_t offset_x, int32_t offset_y) {
         case LEFT:
 
             base_const = ctx.current_viewport.margin_left;
-            tick_to_const = use_val_if_enabled(base_const - style.tick_length, style.draw_tick);
+            tick_to_const = base_const - use_val_if_enabled(style.tick_length, style.draw_tick);
             plot_to_const = use_val_if_enabled(base_const + ctx.current_viewport.graph_width,
                                                style.draw_plot_lines);
             text_const = use_val_if_enabled(tick_to_const - style.text_gap, style.draw_text);
@@ -129,7 +129,7 @@ void LinearAxis::draw(RenderContext& ctx, int32_t offset_x, int32_t offset_y) {
         case RIGHT:
 
             base_const = ctx.current_viewport.margin_left + ctx.current_viewport.graph_width;
-            tick_to_const = use_val_if_enabled(base_const + style.tick_length, style.draw_tick);
+            tick_to_const = base_const + use_val_if_enabled(style.tick_length, style.draw_tick);
             plot_to_const =
                 use_val_if_enabled(ctx.current_viewport.margin_left, style.draw_plot_lines);
             text_const = use_val_if_enabled(tick_to_const + style.text_gap, style.draw_text);

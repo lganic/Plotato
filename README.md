@@ -1,4 +1,4 @@
-# Plotato
+# Plotato - C++ Plotting Library for GTK3
 <p align="center">
   <img src="https://github.com/lganic/Plotato/blob/main/static/Icon.png?raw=true">
 </p>

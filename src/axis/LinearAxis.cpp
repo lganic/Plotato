@@ -74,9 +74,9 @@ void LinearAxis::draw(RenderContext& ctx, int32_t offset_x, int32_t offset_y) {
 
     int32_t base_const;  // Is the X coordinate of the base pos if the axis is left or right. Is the
                          // Y coordinate if the axis is top or bottom.
-    int32_t tick_to_const;  // Is base const if ticks are disabled. Is the X coordinate of the tick to
-                            // coordinate if the axis is left or right. Is the Y coordinate of the
-                            // tick to coordinate if the axis is top or bottom.
+    int32_t tick_to_const;  // Is base const if ticks are disabled. Is the X coordinate of the tick
+                            // to coordinate if the axis is left or right. Is the Y coordinate of
+                            // the tick to coordinate if the axis is top or bottom.
     int32_t plot_to_const;  // Is zero if the plot lines are disabled. Is the X coordinate of the
                             // plot to coordinate if the axis is left or right. Is the Y coordinate
                             // of the plot to coordinate if the axis is top or bottom. (The from pos
